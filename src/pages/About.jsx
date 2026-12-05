@@ -32,7 +32,7 @@ function AboutPage() {
         <br />
         At Michigan, I was once the VP of internal affairs for{" "}
         {makeStyledLink("https://michhackers.com/", "Michigan Hackers")}, as
-        well a mobile engineering lead for the{" "}
+        well as mobile engineering lead for the{" "}
         {makeStyledLink("https://www.michigandaily.com/", "Michigan Daily")},
         the student-run newspaper. Additionally, I did research with{" "}
         {makeStyledLink("https://www.umtri.umich.edu/", "UMTRI")} on using CV to
